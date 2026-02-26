@@ -118,10 +118,10 @@ export function CowHoofSideFootSvg({
       role="img"
       aria-label="Interactive cow hoof side anatomy"
     >
-      <rect className={styles.labelBadge} x="532.758" y="30.694" width="128.467" height="62.162" rx="4.385" />
-      <text className={styles.labelText} x="596.992" y="61.775">
+      {/* <rect className={styles.labelBadge} x="532.758" y="30.694" width="128.467" height="62.162" rx="4.385" /> */}
+      {/* <text className={styles.labelText} x="596.992" y="61.775">
         A
-      </text>
+      </text> */}
 
       {SECTIONS.map((section) => {
         const isActive = activeSectionIds.includes(section.id);

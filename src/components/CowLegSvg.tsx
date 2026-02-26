@@ -163,17 +163,17 @@ export function CowLegSvg({
       role="img"
       aria-label="Interactive cow leg anatomy"
     >
-      <rect
+      {/* <rect
         className={styles.labelBadge}
         x="822.36"
         y="98.56"
         width="90.238"
         height="43.664"
         rx="3.08"
-      />
-      <text className={styles.labelText} x="867.479" y="120.392">
+      /> */}
+      {/* <text className={styles.labelText} x="867.479" y="120.392">
         A
-      </text>
+      </text> */}
 
       {SECTIONS.map((section) => {
         const isActive = activeSectionIds.includes(section.id);
